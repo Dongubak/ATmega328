@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "AVR Build",
+      "type": "shell",
+      "command": "make",
+      "args": [
+        "all"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "AVR Flash",
+      "type": "shell",
+      "command": "make",
+      "args": [
+        "flash"
+      ],
+      "dependsOn": "AVR Build",
+      "group": "none",
+      "problemMatcher": []
+    }
+  ]
+}
